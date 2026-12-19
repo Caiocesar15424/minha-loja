@@ -1,39 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Aurora Store — novidades, estilo e praticidade para o seu dia a dia.">
-<title>URBAN STORE | Moda e estilo</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CG Store — moda, roupas, tênis e acessórios.">
+<title>CG Store</title><link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="announcement">✨ ENVIAMOS PARA TODO O BRASIL • OFERTAS POR TEMPO LIMITADO</div>
-<header class="header">
-  <button class="menu-btn" aria-label="Abrir menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
-  <a class="logo" href="#">URBAN<span>STORE</span></a>
-  <nav class="nav"><a href="#inicio">Início</a><a href="#colecao">Coleção</a><a href="#ofertas">Ofertas</a><a href="#sobre">Sobre nós</a></nav>
-  <div class="header-actions"><button aria-label="Buscar" onclick="document.getElementById('search').focus()">⌕</button><button aria-label="Carrinho" onclick="openCart()">♧ <small id="cart-count">0</small></button></div>
-</header>
-<section class="hero" id="inicio">
-  <div class="hero-copy"><p class="eyebrow">NOVA COLEÇÃO • 2026</p><h1>Vista seu<br><em>próximo nível.</em></h1><p>Peças e acessórios para quem vive o próprio estilo. Encontre seus favoritos com condições especiais.</p><a class="button" href="#colecao">COMPRE AGORA <span>→</span></a></div>
-  <div class="hero-image"><div class="hero-note">URBAN<br><b>ESSENTIALS</b></div></div>
-</section>
-<section class="benefits"><div>♡ <span><b>Compra segura</b><small>Seus dados protegidos</small></span></div><div>♧ <span><b>Envio para todo Brasil</b><small>Praticidade até você</small></span></div><div>✧ <span><b>Suporte dedicado</b><small>Conte com a nossa equipe</small></span></div></section>
-<section class="section" id="colecao"><div class="section-heading"><div><p class="eyebrow">FEITOS PARA VOCÊ</p><h2>Encontre seu estilo</h2></div><a href="#ofertas">Ver todos →</a></div>
-<div class="categories"><a href="#produtos"> <span>✧</span> Mais vendidos</a><a href="#produtos"><span>⌂</span> Moletons & jaquetas</a><a href="#produtos"><span>♡</span> Bonés & acessórios</a><a href="#produtos"><span>✦</span> Camisetas</a></div>
-</section>
-<section class="section products-section" id="ofertas"><div class="section-heading"><div><p class="eyebrow">SELEÇÃO ESPECIAL</p><h2>Destaques da semana</h2><p class="sub">Produtos escolhidos para acompanhar você.</p></div><div class="search-wrap">⌕ <input id="search" placeholder="Buscar produto..." oninput="filterProducts()"></div></div>
-<div class="products" id="produtos">
-<article class="product" data-name="luminária decorativa"><div class="product-img img1"><span class="tag">DESTAQUE</span><button class="heart" onclick="this.classList.toggle('liked')">♡</button></div><div class="product-info"><small>MOLETONS / JAQUETAS</small><h3>Jaqueta Streetwear</h3><div class="price">R$ 229,90 <del>R$ 299,90</del></div><button class="add" onclick="addCart('Jaqueta Streetwear',89.90)">ADICIONAR AO CARRINHO</button></div></article>
-<article class="product" data-name="bolsa casual"><div class="product-img img2"><span class="tag">-20%</span><button class="heart" onclick="this.classList.toggle('liked')">♡</button></div><div class="product-info"><small>CALÇAS</small><h3>Calça Cargo</h3><div class="price">R$ 299,90 <del>R$ 159,90</del></div><button class="add" onclick="addCart('Calça Cargo',119.90)">ADICIONAR AO CARRINHO</button></div></article>
-<article class="product" data-name="fone bluetooth"><div class="product-img img3"><span class="tag">NOVO</span><button class="heart" onclick="this.classList.toggle('liked')">♡</button></div><div class="product-info"><small>CAMISETAS</small><h3>Camiseta Oversized</h3><div class="price">R$ 99,90 <del>R$ 99,90</del></div><button class="add" onclick="addCart('Camiseta Oversized',79.90)">ADICIONAR AO CARRINHO</button></div></article>
-<article class="product" data-name="garrafa térmica"><div class="product-img img4"><span class="tag">MAIS VENDIDO</span><button class="heart" onclick="this.classList.toggle('liked')">♡</button></div><div class="product-info"><small>BONÉS / ACESSÓRIOS</small><h3>Boné Urban</h3><div class="price">R$ 59,90 <del>R$ 99,90</del></div><button class="add" onclick="addCart('Boné Urban',59.90)">ADICIONAR AO CARRINHO</button></div></article>
-</div></section>
-<section class="banner" id="sobre"><div><p class="eyebrow">A SUA LOJA, DO SEU JEITO</p><h2>Seu visual.<br>Sua identidade.</h2><p>Moda urbana, atitude e conforto para todos os dias.</p><a class="button light" href="#colecao">DESCUBRA MAIS →</a></div></section>
-<footer><a class="logo" href="#">URBAN<span>STORE</span></a><p>Moda urbana para expressar sua identidade.</p><div class="footer-links"><a href="#">Instagram</a><a href="mailto:contato@sualoja.com">Contato</a><a href="#">Política de privacidade</a><a href="#">Trocas e devoluções</a></div><small>© 2026 Aurora Store. Todos os direitos reservados.</small></footer>
-<div class="toast" id="toast"></div>
-<div class="cart-panel" id="cart"><div class="cart-head"><h3>Seu carrinho</h3><button onclick="closeCart()">✕</button></div><div id="cart-items">Seu carrinho está vazio.</div><div class="cart-total" id="cart-total"></div><p class="cart-note">Demonstração: configure um checkout antes de começar a vender.</p></div>
-<script src="script.js"></script>
+<div class="topbar">MODA E ESTILO • OFERTAS SELECIONADAS</div>
+<header><a class="logo" href="#">CG<span>STORE</span></a>
+<form id="search-form"><input id="search" type="search" placeholder="Buscar produtos..."><button>⌕</button></form>
+<div class="bag">Sacola <b id="count">0</b></div></header>
+<nav><button class="active" data-cat="todos">Todos</button><button data-cat="roupas">Roupas</button><button data-cat="tenis">Tênis</button><button data-cat="acessorios">Acessórios</button></nav>
+<main>
+<section class="hero"><small>SEU ESTILO, SUA ESCOLHA</small><h1>Peças que combinam<br>com você.</h1><p>Roupas, tênis e acessórios para o dia a dia.</p><a href="#produtos">VER PRODUTOS →</a></section>
+<section id="produtos"><small>SELEÇÃO CG STORE</small><h2>Produtos em destaque</h2><div class="grid" id="grid"></div><p id="empty" hidden>Nenhum produto encontrado.</p></section>
+</main>
+<footer><a class="logo" href="#">CG<span>STORE</span></a><p>Moda, roupas, tênis e acessórios.</p><small>© <span id="year"></span> CG Store. Alguns links podem ser de afiliados.</small></footer>
+<div id="toast"></div><script src="script.js"></script>
 </body></html>
