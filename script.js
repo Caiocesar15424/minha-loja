@@ -1,0 +1,6 @@
+const cart=[];const money=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function addCart(name,price){cart.push({name,price});document.getElementById('cart-count').textContent=cart.length;const t=document.getElementById('toast');t.textContent=name+' adicionado ao carrinho!';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200);renderCart()}
+function renderCart(){const box=document.getElementById('cart-items');if(!cart.length){box.textContent='Seu carrinho está vazio.';document.getElementById('cart-total').textContent='';return}box.innerHTML=cart.map((p,i)=>`<div class="cart-row"><span>${p.name}</span><span>${money(p.price)} <button onclick="removeCart(${i})">×</button></span></div>`).join('');document.getElementById('cart-total').textContent='Total: '+money(cart.reduce((s,p)=>s+p.price,0))}
+function removeCart(i){cart.splice(i,1);document.getElementById('cart-count').textContent=cart.length;renderCart()}
+function openCart(){document.getElementById('cart').classList.add('open')}function closeCart(){document.getElementById('cart').classList.remove('open')}
+function filterProducts(){const q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.product').forEach(p=>p.style.display=p.dataset.name.includes(q)?'':'none')}
