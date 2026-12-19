@@ -1,10 +1,10 @@
 // Troque os links de exemplo pelos seus links de afiliado.
 const products=[
-{name:"Nike Tech Fleece",cat:"roupas",label:"Roupas",price:"R$ 319,90",old:"R$ 449,90",img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85",link:""},
-{name:"Mizuno Wave Prophecy 14",cat:"tenis",label:"Tênis",price:"R$ 319,90",old:"R$ 550,00",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",link:""},
+{name:"Nike Tech Fleece",cat:"roupas",label:"Roupas",price:"R$ 319,90",old:"R$ 550,00",img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85",link:""},
+{name:"Mizuno Wave Prophecy 14",cat:"tenis",label:"Tênis",price:"R$ 259,90",old:"R$ 429,90",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",link:""},
 {name:"Moletom minimalista",cat:"roupas",label:"Roupas",price:"R$ 89,90",old:"",img:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
 {name:"Bolsa transversal",cat:"acessorios",label:"Acessórios",price:"R$ 59,90",old:"R$ 79,90",img:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
-{name:"Tênis esportivo",cat:"tenis",label:"Tênis",price:"R$ 149,90",old:"",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
+{name:"Niks Air Max Tn",cat:"tenis",label:"Tênis",price:"R$ 279,90",old:"",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
 {name:"Boné clássico",cat:"acessorios",label:"Acessórios",price:"R$ 39,90",old:"R$ 49,90",img:"https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
 {name:"Calça jeans reta",cat:"roupas",label:"Roupas",price:"R$ 99,90",old:"",img:"https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
 {name:"Óculos de sol",cat:"acessorios",label:"Acessórios",price:"R$ 34,90",old:"R$ 49,90",img:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"}
