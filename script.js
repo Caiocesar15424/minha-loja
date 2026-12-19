@@ -1,7 +1,7 @@
 // Troque os links de exemplo pelos seus links de afiliado.
 const products=[
-{name:"Camiseta básica oversized",cat:"roupas",label:"Roupas",price:"R$ 49,90",old:"R$ 69,90",img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
-{name:"Tênis casual urbano",cat:"tenis",label:"Tênis",price:"R$ 129,90",old:"R$ 159,90",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
+{name:"Nike Tech Fleece",cat:"roupas",label:"Roupas",price:"R$ 319,90",old:"R$ 449,90",img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85",link:""},
+{name:"Mizuno Wave Prophecy 14",cat:"tenis",label:"Tênis",price:"R$ 319,90",old:"R$ 550,00",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",link:""},
 {name:"Moletom minimalista",cat:"roupas",label:"Roupas",price:"R$ 89,90",old:"",img:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
 {name:"Bolsa transversal",cat:"acessorios",label:"Acessórios",price:"R$ 59,90",old:"R$ 79,90",img:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
 {name:"Tênis esportivo",cat:"tenis",label:"Tênis",price:"R$ 149,90",old:"",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",link:"https://www.shopee.com.br/"},
